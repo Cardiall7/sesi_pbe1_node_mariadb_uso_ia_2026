@@ -6,7 +6,7 @@ Sistema desenvolvido para registrar e consultar como empresas, escolas e pessoas
 
 ## MER DER Conceitual
 
-![MER DER](./backend_usos_ia/docs/der_uso_ia.png)
+![MER DER](./der_uso_ia.png)
 
 ## Tecnologias Utilizadas
 
@@ -24,41 +24,41 @@ Sistema desenvolvido para registrar e consultar como empresas, escolas e pessoas
 
 **Listar usuários**
 
-![Listar usuários](./backend_usos_ia/docs/listar_usuarios.png)
+![Listar usuários](./listar_usuarios.png)
 
 **Cadastrar usuário**
 
-![Cadastrar usuário](./backend_usos_ia/docs/cadastrar_usuarios.png)
+![Cadastrar usuário](./cadastrar_usuarios.png)
 
 **Alterar usuário**
 
-![Alterar usuário](./backend_usos_ia/docs/alterar_usuarios.png)
+![Alterar usuário](./alterar_usuarios.png)
 
 **Login**
 
-![Login](./backend_usos_ia/docs/login.png)
+![Login](./login.png)
 
 **Excluir usuário**
 
-![Excluir usuário](./backend_usos_ia/docs/excluir_usuarios.png)
+![Excluir usuário](./excluir_usuarios.png)
 
 ### Registros de Uso de IA
 
 **Listar registros**
 
-![Listar registros](./backend_usos_ia/docs/listar_registros.png)
+![Listar registros](./listar_registros.png)
 
 **Cadastrar registro**
 
-![Cadastrar registro](./backend_usos_ia/docs/cadastrar_registros.png)
+![Cadastrar registro](./cadastrar_registros.png)
 
 **Alterar registro**
 
-![Alterar registro](./backend_usos_ia/docs/alterar_registros.png)
+![Alterar registro](./alterar_registros.png)
 
 **Excluir registro**
 
-![Excluir registro](./backend_usos_ia/docs/excluir_registros.png)
+![Excluir registro](./excluir_registros.png)
 
 ### Resumo dos Níveis de Risco
 
